@@ -22,5 +22,5 @@ Replace these placeholder links in `index.html`:
 Open `index.html` in a browser.
 
 ## Deploy
-<a href="https://dev-by-trisha.github.io/My_Portfolio/" target="_blank">Click Me!</a>
+<a href="https://trrisha68.github.io/My_Portfolio/" target="_blank">Click Me!</a>
 This can be deployed easily using GitHub Pages, Netlify or another static hosting service.
